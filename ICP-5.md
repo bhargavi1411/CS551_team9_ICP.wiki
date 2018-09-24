@@ -7,15 +7,11 @@ Class ID : 6
 
 Task : 
 
-
 Modify the MyMapsActivity class to display user’s current location with a marker on the mapalong with coordinate details (lat,long).
-
 
 Tools Used:
 
-
 Android Studio
-
 
 Android Device
 
