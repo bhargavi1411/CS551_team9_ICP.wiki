@@ -60,12 +60,21 @@ when we add the markers the area we want to find is placed with a red marker.
 we can get the location name using the markers and camera update factory.
 ![](https://github.com/bhargavi1411/CS551_team9_ICP/blob/4e58c711d98f0998514067521164c2b3fdf2c57e/icp5/documentation/Screen%20Shot%202018-09-24%20at%2012.02.51%20AM.png?raw=true)
 
-
+In OnMapReady function check if the location is null or not.
+If the location is null then set accuracy and set the last known location.
+And then enable map if the location is disabled.
 ![](https://github.com/bhargavi1411/CS551_team9_ICP/blob/c4b9210d86021773b4091567f68294e8dcee2e7f/icp5/documentation/Screen%20Shot%202018-09-24%20at%207.38.45%20AM.png?raw=true)
 
+Here we set the latitude and longitude in the LatLang Class.
+And then we create a marker with user location and a title.
 
 ![](https://github.com/bhargavi1411/CS551_team9_ICP/blob/c4b9210d86021773b4091567f68294e8dcee2e7f/icp5/documentation/Screen%20Shot%202018-09-24%20at%207.38.48%20AM.png?raw=true)
 
 Output Screenshot:
 
+This the output.
+It displays the user location with a marker and the corresponding latitude and the longitude values.
+
 ![](https://github.com/bhargavi1411/CS551_team9_ICP/blob/c4b9210d86021773b4091567f68294e8dcee2e7f/icp5/documentation/Output1.PNG?raw=true)
+
+This is our required ICP.
