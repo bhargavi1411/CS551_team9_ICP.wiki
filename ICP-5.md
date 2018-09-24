@@ -80,4 +80,6 @@ It displays the user location with a marker and the corresponding latitude and t
 This is the output obtained when we connect to an android device.
 It displays the users location with a marker and the corresponding latitude and longitude values.
 ![](https://github.com/bhargavi1411/CS551_team9_ICP/blob/81648ed475993bfe2741e094223f17864c7c5ed0/icp5/documentation/mobileoutput.png?raw=true)
+
+
 This is our required ICP.
