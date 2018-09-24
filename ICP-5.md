@@ -32,11 +32,15 @@ You need the different API key for each encryption key,including the release key
 ![](https://github.com/bhargavi1411/CS551_team9_ICP/blob/4e58c711d98f0998514067521164c2b3fdf2c57e/icp5/documentation/Screen%20Shot%202018-09-24%20at%2012.03.57%20AM.png?raw=true)
 
 
-
-
-
+First we have created a MapActivity Class which implements OnMapReadyCallback.
+We have obtained the SupportMapFragment which notifies us when the map is ready to be used.
+And then we have used the LocationManager  to get the system service.
+When the Location Service grants the permission  Activity Compat handles it.
+We have to check whether the Location Manager has provided us with a Network Provider or a GPS Provider
 
 
 ![](https://github.com/bhargavi1411/CS551_team9_ICP/blob/4e58c711d98f0998514067521164c2b3fdf2c57e/icp5/documentation/Screen%20Shot%202018-09-24%20at%2012.01.14%20AM.png?raw=true)
+
+
 
 ![](https://github.com/bhargavi1411/CS551_team9_ICP/blob/4e58c711d98f0998514067521164c2b3fdf2c57e/icp5/documentation/Screen%20Shot%202018-09-24%20at%2012.02.34%20AM.png?raw=true)
