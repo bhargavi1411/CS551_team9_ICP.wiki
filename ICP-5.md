@@ -12,10 +12,19 @@ Modify the MyMapsActivity class to display user’s current location with a mark
 
 
 Tools Used:
+
+
 Android Studio
 Android Device
 
 Code Screenshots:
+
+
+First we have to get the Google API key to access the google maps using android studio.
+We can get the Keys using Google developer site.
+Once we acquire the key we have to the key in the key field.
+
+![](https://github.com/bhargavi1411/CS551_team9_ICP/blob/4e58c711d98f0998514067521164c2b3fdf2c57e/icp5/documentation/Screen%20Shot%202018-09-24%20at%2012.03.34%20AM.png?raw=true)
 
 
 
