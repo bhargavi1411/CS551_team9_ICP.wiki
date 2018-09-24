@@ -26,7 +26,6 @@ The API Key for Google Maps-based APIs is defined as a string resource.
 ![](https://github.com/bhargavi1411/CS551_team9_ICP/blob/4e58c711d98f0998514067521164c2b3fdf2c57e/icp5/documentation/Screen%20Shot%202018-09-24%20at%2012.03.34%20AM.png?raw=true)
 
 The android name and value is assigned with the google API key we have acquired.
-
 The API Key is linked with the encryption key used to sign the API.
 You need the different API key for each encryption key,including the release key that is used to sign the API Key for publishing.
 
