@@ -59,3 +59,7 @@ we have to add the markers to display the required location.
 when we add the markers the area we want to find is placed with a red marker.
 we can get the location name using the markers and camera update factory.
 ![](https://github.com/bhargavi1411/CS551_team9_ICP/blob/4e58c711d98f0998514067521164c2b3fdf2c57e/icp5/documentation/Screen%20Shot%202018-09-24%20at%2012.02.51%20AM.png?raw=true)
+
+Output Screenshot:
+
+![](https://github.com/bhargavi1411/CS551_team9_ICP/blob/c4b9210d86021773b4091567f68294e8dcee2e7f/icp5/documentation/Output1.PNG?raw=true)
