@@ -41,6 +41,9 @@ We have to check whether the Location Manager has provided us with a Network Pro
 
 ![](https://github.com/bhargavi1411/CS551_team9_ICP/blob/4e58c711d98f0998514067521164c2b3fdf2c57e/icp5/documentation/Screen%20Shot%202018-09-24%20at%2012.01.14%20AM.png?raw=true)
 
-
+If it is a Network Provider then we have to request the location updates from the Network Provider.
+We have to acquire the latitude and longitude values using geocoder.
+The GeoCoder uses the CameraUpdateFactory to display the user current location.
+We can use the geocoder to get the locality,country name and so on.
 
 ![](https://github.com/bhargavi1411/CS551_team9_ICP/blob/4e58c711d98f0998514067521164c2b3fdf2c57e/icp5/documentation/Screen%20Shot%202018-09-24%20at%2012.02.34%20AM.png?raw=true)
