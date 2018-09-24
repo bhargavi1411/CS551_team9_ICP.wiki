@@ -63,6 +63,8 @@ we can get the location name using the markers and camera update factory.
 
 ![](https://github.com/bhargavi1411/CS551_team9_ICP/blob/c4b9210d86021773b4091567f68294e8dcee2e7f/icp5/documentation/Screen%20Shot%202018-09-24%20at%207.38.45%20AM.png?raw=true)
 
+![](https://github.com/bhargavi1411/CS551_team9_ICP/blob/c4b9210d86021773b4091567f68294e8dcee2e7f/icp5/documentation/Screen%20Shot%202018-09-24%20at%207.38.48%20AM.png?raw=true)
+
 Output Screenshot:
 
 ![](https://github.com/bhargavi1411/CS551_team9_ICP/blob/c4b9210d86021773b4091567f68294e8dcee2e7f/icp5/documentation/Output1.PNG?raw=true)
