@@ -28,3 +28,5 @@ Output Screenshots:
 ![](https://github.com/bhargavi1411/CS551_team9_ICP/blob/master/6-ICP/screenshots/Screen%20Shot%202018-10-01%20at%202.55.08%20AM.png?raw=true)
 
 ![](https://github.com/bhargavi1411/CS551_team9_ICP/blob/master/6-ICP/screenshots/Screen%20Shot%202018-10-01%20at%202.55.13%20AM.png?raw=true)
+
+![](https://github.com/bhargavi1411/CS551_team9_ICP/blob/master/6-ICP/screenshots/Screen%20Shot%202018-10-01%20at%202.55.24%20AM.png?raw=true)
