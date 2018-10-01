@@ -12,3 +12,5 @@ Make changes to the template to display
 Code Screenshots:
 
 ![](https://github.com/bhargavi1411/CS551_team9_ICP/blob/master/6-ICP/screenshots/Screen%20Shot%202018-10-01%20at%208.51.06%20AM.png?raw=true)
+
+![](https://github.com/bhargavi1411/CS551_team9_ICP/blob/master/6-ICP/screenshots/Screen%20Shot%202018-10-01%20at%208.51.18%20AM.png?raw=true)
