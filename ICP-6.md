@@ -10,3 +10,5 @@ Make changes to the template to display
 2.Register Page with [Username, first name, Last name, Password, Confirm password] fields and [Register] buttonDeploy the application to android device/ web/ ionic lab 
 
 Code Screenshots:
+
+![](https://github.com/bhargavi1411/CS551_team9_ICP/blob/master/6-ICP/screenshots/Screen%20Shot%202018-10-01%20at%208.51.06%20AM.png?raw=true)
