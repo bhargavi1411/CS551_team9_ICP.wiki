@@ -34,4 +34,7 @@ Output:
 
 ![](https://github.com/bhargavi1411/CS551_team9_ICP/blob/master/9-ICP/DOCUMENTATION/Screen%20Shot%202018-10-22%20at%208.37.25%20AM.png?raw=true)
 
+![](https://github.com/bhargavi1411/CS551_team9_ICP/blob/master/9-ICP/DOCUMENTATION/Screen%20Shot%202018-10-22%20at%209.05.16%20AM.png?raw=true)
+
+![](https://github.com/bhargavi1411/CS551_team9_ICP/blob/master/9-ICP/DOCUMENTATION/Screen%20Shot%202018-10-22%20at%208.37.48%20AM%20copy.png?raw=true)
 
