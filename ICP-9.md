@@ -12,11 +12,11 @@ First we have to create an mlab account.
 
 ![](https://github.com/bhargavi1411/CS551_team9_ICP/blob/master/9-ICP/DOCUMENTATION/Screen%20Shot%202018-10-21%20at%208.19.50%20PM.png?raw=true)
 
-https://github.com/bhargavi1411/CS551_team9_ICP/blob/master/9-ICP/DOCUMENTATION/Screen%20Shot%202018-10-21%20at%208.21.36%20PM.png?raw=true
+![](https://github.com/bhargavi1411/CS551_team9_ICP/blob/master/9-ICP/DOCUMENTATION/Screen%20Shot%202018-10-21%20at%208.21.36%20PM.png?raw=true)
 
 ![](https://github.com/bhargavi1411/CS551_team9_ICP/blob/master/9-ICP/DOCUMENTATION/Screen%20Shot%202018-10-21%20at%208.29.02%20PM.png?raw=true)
 
-https://github.com/bhargavi1411/CS551_team9_ICP/blob/master/9-ICP/DOCUMENTATION/Screen%20Shot%202018-10-21%20at%208.30.14%20PM.png?raw=true
+![](https://github.com/bhargavi1411/CS551_team9_ICP/blob/master/9-ICP/DOCUMENTATION/Screen%20Shot%202018-10-21%20at%208.30.14%20PM.png?raw=true)
 
 We have to create a database user.
 
